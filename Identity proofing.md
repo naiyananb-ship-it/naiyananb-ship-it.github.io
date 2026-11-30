@@ -1,6 +1,4 @@
 # Identity proofing
-**Int'l Computer Security Day**
-
 ---
 
 ## 1. นิยามตาม CISSP Glossary (ISC2)

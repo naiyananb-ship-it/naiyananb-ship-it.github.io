@@ -5,4 +5,4 @@
 
 ---
 
-![Steg](./Naiyanan_Steg.jpg)
+![Steg](./Naiyanan_Steg.png)
